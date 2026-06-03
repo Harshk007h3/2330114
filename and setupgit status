@@ -1,0 +1,22 @@
+warning: in the working copy of 'package.json', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/package.json b/package.json[m
+[1mindex 65f8e91..0e67dbc 100644[m
+[1m--- a/package.json[m
+[1m+++ b/package.json[m
+[36m@@ -9,9 +9,15 @@[m
+     "lint": "eslint"[m
+   },[m
+   "dependencies": {[m
+[32m+[m[32m    "@emotion/react": "^11.14.0",[m
+[32m+[m[32m    "@emotion/styled": "^11.14.1",[m
+[32m+[m[32m    "@mui/icons-material": "^9.0.1",[m
+[32m+[m[32m    "@mui/material": "^9.0.1",[m
+[32m+[m[32m    "axios": "^1.17.0",[m
+     "next": "16.2.7",[m
+     "react": "19.2.4",[m
+[31m-    "react-dom": "19.2.4"[m
+[32m+[m[32m    "react-dom": "19.2.4",[m
+[32m+[m[32m    "zustand": "^5.0.14"[m
+   },[m
+   "devDependencies": {[m
+     "@tailwindcss/postcss": "^4",[m
